@@ -1,0 +1,49 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+.container{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: Papyrus;
+    background-color: #871212;
+    color: #ebe2e0;
+}
+img{
+    height: 70px;
+    width: 70px;
+}
+.result{
+    text-align: center;
+    font-size: small;
+    height: 200px;
+}
+.result img{
+    height: 200px;
+    width: 200px;
+}
+.comp_ch,.human_ch{
+    text-align: center;
+    font-size: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+.choices{
+    display: flex;
+    justify-content: space-around;
+    width: 600px;
+    margin: 15px;
+}
+.human_ch{
+    margin-top: 15px;
+}
+.comp_ch{
+    margin-bottom: 15px;
+}
